@@ -9,6 +9,7 @@
         <description lang="en_GB">Monochrome white studio logos and production company icons for anime media in Kodi skins.</description>
         <platform>all</platform>
         <license>GPL-3.0-or-later</license>
+        <website>https://kanso-project.github.io/</website>
         <source>https://github.com/Kanso-Project/resource.images.studios.kanso.white</source>
         <assets>
             <icon>icon.png</icon>
