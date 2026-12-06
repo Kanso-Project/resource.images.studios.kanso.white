@@ -8,5 +8,6 @@ jobs:
     with:
       addon_id: resource.images.studios.kanso.white
       display_name: Kanso Anime Studio Icons - White
+      channel: repo
     secrets:
       KANSO_REPO_TOKEN: ${{ secrets.KANSO_REPO_TOKEN }}
