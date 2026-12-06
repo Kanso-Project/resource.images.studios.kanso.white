@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="resource.images.studios.kanso.white" name="Kanso Anime Studio Icons - White" version="1.0.0" provider-name="Kanso Project">
+    <extension point="kodi.resource.images" compile="false" type="studios" />
+    <requires>
+        <import addon="kodi.resource" version="1.0.0"/>
+    </requires>
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en_GB">White anime production studio icons</summary>
+        <description lang="en_GB">Monochrome white studio logos and production company icons for anime media in Kodi skins.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-or-later</license>
+        <source>https://github.com/Kanso-Project/resource.images.studios.kanso.white</source>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
