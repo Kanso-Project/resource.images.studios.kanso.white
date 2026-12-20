@@ -1,2 +1,7 @@
+Changelog v1.1.0 (2026-12-19):
+- 494 Canonical Studio Logos:
+  - Replace 185 mixed-case-colliding studio PNGs (28 collision groups) with 494 canonical oxipng-optimized logos matching context.kanso (-70% package size, 0 case collisions)
+  - Preserve exact ListItem.Studio display casing for Linux/Android Kodi skins and 100% coloured/white parity
+
 Changelog v1.0.0 (2026-12-05):
 - Initial Kanso-Project release (rebranded to resource.images.studios.kanso.white, 185 studio icons).
