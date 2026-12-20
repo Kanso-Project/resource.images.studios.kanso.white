@@ -12,18 +12,18 @@ kodi-addon-checker . --branch omega --skip-dependency-checks  # optional if inst
 
 ## 2. Purpose & Extension Points (`addon.xml`)
 
-- **Add-on ID:** `resource.images.studios.kanso.white` (*Kanso Studio Icons - White*, `v1.0.0`, universal `repo/` channel).
+- **Add-on ID:** `resource.images.studios.kanso.white` (*Kanso Studio Icons - White*, universal `repo/` channel).
 - **Extension:** `kodi.resource.images` (`type="studios"`, `info.xml` with `format=png`, `subfolders=false`).
 
 ## 3. Dependency (`C-27`) & Parity Contracts
 
 - **`<requires>`:** Strictly `kodi.resource` (`1.0.0`). Zero internal Kanso dependencies.
 - **Don't** add or remove studio PNGs without updating `resource.images.studios.kanso.coloured` in lockstep.
-- **Do** keep 100% filename parity between white and coloured studio packs (currently **185** PNG logos in each pack; 36 legacy mixed-case filename pairs are tracked in `../development.kanso/docs/IDEAS_AND_ROADMAP.md` for coordinated lowercase deduplication alongside `context.kanso`'s 494-studio set).
+- **Do** keep 100% filename parity between white and coloured studio packs (**494** canonical, `oxipng`-optimized studio PNGs matching `context.kanso/resources/images/studios/white/`, `0` case-insensitive collisions).
 
 ## 4. Repository Invariants (Don't / Do)
 
-- **Artwork & Packaging Hygiene:** **Don't** introduce non-PNG files, broken filenames, or CRLF/BOM on `changelog.txt` / `LICENSE.txt`. **Do** keep new studio filenames strictly lowercase matching normalized primary studio slugs, and keep `LICENSE.txt` (`GPL-3.0-or-later`) and `changelog.txt` at `0644` LF.
+- **Artwork & Packaging Hygiene:** **Don't** introduce non-PNG files, mixed-case filename collisions (breaks Windows/macOS checkouts), blindly lowercase loose PNGs (breaks exact `$INFO[ListItem.Studio]` lookup in Kodi's `CResource::GetFullPath()` on Linux/Android), or CRLF/BOM on `changelog.txt` / `LICENSE.txt`. **Do** match canonical display-case studio names from `context.kanso` with zero case-insensitive collisions, and keep `LICENSE.txt` (`GPL-3.0-or-later`) and `changelog.txt` at `0644` LF.
 - **Git Signing:** Pass `--no-gpg-sign` on `git commit` and `--no-sign` on `git tag` in automated environments without GPG access.
 
 See [README.md](README.md) and [docs/README.md](docs/README.md).
